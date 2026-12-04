@@ -33,7 +33,7 @@ Two week-level decisions sit on top of the per-game scores:
   denominator. Quiet weeks get 2–4 picks, viral weeks up to 10.
 
 On the 12 public practice snapshots (leave-one-case-out) this scores
-about 0.68 on average, passing 9 of 13 dev cases at their bars.
+about 0.68 on average, passing 10 of 13 dev cases at their bars.
 
 ## Running it
 
