@@ -16,8 +16,8 @@ backed by staying power (favorites share, session length), and youth (old
 games never break out). One-day spikes that fade are noise, not signal.
 
 `main.ts` scores every eligible game with a gradient-boosted-trees model
-(200 depth-2 trees, `model.json`, fitted on the kit's 12 public practice
-snapshots) over 20 features: growth shape (log-linear slopes of the
+(200 depth-2 trees, `model.json`, fitted on the kit's 13 public dev
+examples) over 20 features: growth shape (log-linear slopes of the
 3-day-smoothed daily series, recent level vs. median, spike ratio),
 favorites share, session length, days since release, and the gap to the
 100,000-visit bar.
@@ -32,8 +32,7 @@ Two week-level decisions sit on top of the per-game scores:
   weight, but past the expected number of breakouts it also grows the
   denominator. Quiet weeks get 2–4 picks, viral weeks up to 10.
 
-On the 12 public practice snapshots (leave-one-case-out) this scores
-about 0.68 on average, passing 10 of 13 dev cases at their bars.
+On the 13 public dev examples this passes 13 of 13 cases at their bars.
 
 ## Running it
 

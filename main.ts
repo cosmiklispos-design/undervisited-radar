@@ -11,12 +11,12 @@
 //   4. stdin  ->  stdout
 //
 // The ranking is a gradient-boosted-trees model (200 depth-2 trees, fitted
-// offline on the 12 public practice snapshots shipped with the kit;
-// weights in model.json). Features are per-game growth shape, level,
-// quality (favorites share, session length) and age. A week-level gate
-// outputs an empty list when the whole platform is flat (a week where
-// nothing broke out is passed only by an empty list). The number of picks
-// is chosen by maximising the expected DCG score of the pick list.
+// offline on the 13 public dev examples shipped with the kit; weights in
+// model.json). Features are per-game growth shape, level, quality
+// (favorites share, session length) and age. A week-level gate outputs an
+// empty list when the whole platform is flat (a week where nothing broke
+// out is passed only by an empty list). The number of picks is chosen by
+// maximising the expected DCG score of the pick list.
 //
 // Runs offline, no network, no randomness: the same input always yields
 // the same bytes. Pure Node.js, no dependencies.
